@@ -1,0 +1,8 @@
+{
+  "name": "MAITRI: AI Voice Companion",
+  "description": "An AI voice companion for astronauts, providing psychological and physical well-being support through emotion detection, empathetic conversation, and workout suggestions.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
